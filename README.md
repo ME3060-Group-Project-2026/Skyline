@@ -1,6 +1,6 @@
-# Project Title
+# Passive Solar Tracker
 
-**Group:** GXX  
+**Group:** Skyline
 **Supervisor:** Dr. ...
 
 | Member | E-Number | Contribution |
