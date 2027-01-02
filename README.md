@@ -1,6 +1,6 @@
 # Design, Fabrication, and Validation of a Passive Solar Tracker for Photovoltaic and Solar Thermal Systems
 
-**Group:** GXX  
+**Group:** Skyline 
 **Supervisor:** Ms. Lekha Bakmeedeniya
 
 | Member | E-Number | Contribution |
